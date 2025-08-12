@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ExpertSoft PD M4 - Customers Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Customers Dashboard</h1>
+  </header>
+
+  <main>
+    <section class="form">
+      <h2>Create / Update</h2>
+      <form id="customer-form">
+        <input type="hidden" id="customer_id">
+        <input required id="first_name" placeholder="First name">
+        <input required id="last_name" placeholder="Last name">
+        <input id="email" placeholder="Email">
+        <input id="phone" placeholder="Phone">
+        <input required id="document_number" placeholder="Document number">
+        <button type="submit">Add</button>
+        <button type="button" id="reset">Reset</button>
+      </form>
+    </section>
+
+    <section class="table">
+      <h2>Customers</h2>
+      <table id="tbl">
+        <thead><tr>
+          <th>ID</th><th>Name</th><th>Document</th><th>Email</th><th>Phone</th><th>Actions</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+*{ box-sizing:border-box; }
+
+body{ 
+    font-family: system-ui, Arial; 
+    margin:0; 
+    background:#f7fafc; 
+    color:#19193d; }
+
+header{ 
+    background:#0a0a16; 
+    color:#fff; 
+    padding:16px 24px; }
+
+main{ 
+    max-width: 980px; 
+    margin: 24px auto; 
+    padding: 0 16px; }
+
+section{ 
+    background:#fff; 
+    padding:16px; border-radius:12px; 
+    box-shadow: 0 8px 20px rgba(0,0,0,.06); 
+    margin-bottom:16px;}
+
+form{ 
+    display:grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap:12px; }
+
+form input{ 
+    padding:10px; 
+    border:1px solid #ddd; 
+    border-radius:8px; }
+
+form button{ 
+    padding:10px 14px; 
+    border:none; 
+    border-radius:8px; 
+    background:#3a0707; 
+    color:#fff; 
+    cursor:pointer; }
+
+table{ 
+    width:100%; 
+    border-collapse: collapse; }
+
+th, td{ 
+    padding:10px; 
+    border-bottom:1px solid #eee; 
+    text-align:left; }
+
+.actions button{ margin-right:8px; }
